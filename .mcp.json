@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "boken": { "type": "http", "url": "https://boken.to/mcp" }
+  }
+}

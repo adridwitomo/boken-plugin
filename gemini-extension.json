@@ -1,0 +1,8 @@
+{
+  "name": "boken",
+  "version": "1.0.0",
+  "description": "Make and update your Boken, the one page that shows your work, by asking your AI.",
+  "mcpServers": {
+    "boken": { "httpUrl": "https://boken.to/mcp" }
+  }
+}

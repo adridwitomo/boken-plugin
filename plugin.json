@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "boken",
+  "version": "1.0.0",
+  "description": "Make and update your Boken, the one page that shows your work, by asking your AI.",
+  "author": { "name": "Boken", "url": "https://boken.to" },
+  "homepage": "https://boken.to/connect",
+  "keywords": ["boken", "portfolio", "profile", "resume", "link in bio", "personal website"]
+}

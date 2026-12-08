@@ -1,0 +1,6 @@
+{
+  "name": "boken",
+  "owner": { "name": "Boken", "email": "support@boken.to" },
+  "metadata": { "description": "Boken for Claude Code" },
+  "plugins": [{ "name": "boken", "source": "./", "description": "Make and update your Boken, the one page that shows your work, by asking your AI." }]
+}
