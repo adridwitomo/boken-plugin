@@ -1,12 +1,12 @@
 {
   "name": "boken",
   "displayName": "Boken",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Make and update your Boken, the one page that shows your work, by asking your AI.",
   "author": { "name": "Boken" },
   "homepage": "https://boken.to/connect",
   "repository": "https://github.com/adridwitomo/boken-plugin",
   "license": "MIT",
-  "logo": "assets/icon.png",
+  "logo": "https://boken.to/apple-icon.png",
   "keywords": ["boken", "portfolio", "profile", "resume", "link-in-bio"]
 }
