@@ -7,6 +7,9 @@
   "homepage": "https://boken.to/connect/claude",
   "repository": "https://github.com/adridwitomo/boken-plugin",
   "privacyPolicyUrl": "https://boken.to/privacy",
+  "supportUrl": "https://boken.to/support",
+  "documentationUrl": "https://boken.to/connect/claude",
+  "termsOfServiceUrl": "https://boken.to/terms",
   "license": "MIT",
   "keywords": ["boken", "portfolio", "profile", "resume", "link-in-bio"]
 }
