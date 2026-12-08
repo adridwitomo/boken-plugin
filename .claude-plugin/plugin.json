@@ -1,7 +1,7 @@
 {
   "name": "boken",
   "displayName": "Boken",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Make and update your Boken, the one page that shows your work, by asking Claude.",
   "author": { "name": "Boken", "url": "https://boken.to" },
   "homepage": "https://boken.to/connect/claude",
